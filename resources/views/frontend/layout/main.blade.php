@@ -86,13 +86,13 @@
 <header class="text-white" style="position: relative; background-image: url('/images/photo_2024-08-26_22-44-44 (2).jpg'); background-size: cover; background-position: center; min-height: 100vh;">
     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5);"></div>
     <div class="container px-4 text-center" style="position: relative; z-index: 1;">
-        <h1 class="fw-bolder">Selamat Datang di Pantai Krokoh</h1>
-        <p class="lead">Salah Satu Tempat Hidden Gem Terbaik Yang Ada di Yogyakarta</p>
-        <a class="btn btn-lg btn-light" href="#about">Oke Gasss!</a>
+        <h1 class="fw-bolder" style="color: #FFFAF0;">Selamat Datang di Pantai Krokoh</h1> <!-- Menggunakan warna putih floral -->
+        <p class="lead" style="color: #FFD700;">Salah Satu Tempat Hidden Gem Terbaik Yang Ada di Yogyakarta</p> <!-- Menggunakan warna emas -->
+        <a class="btn btn-lg btn-light" href="#about" style="color: #000000;">Oke Gasss!</a> <!-- Menggunakan warna hitam -->
     </div>
 </header>
 
-<!-- Include the content sections -->
+
 @include('frontend.content.about')
 @include('frontend.content.galeri')
 @include('frontend.content.contact')
